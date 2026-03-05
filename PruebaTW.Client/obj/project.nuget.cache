@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Sj4V+jmIzlFjMkOX8cA8tRuCWMUphjas8nud194mL6EnhKsnGMgNyP9y+T8x7j6XTMy2Z7HTy6nOKOKMbTZTiQ==",
+  "success": true,
+  "projectFilePath": "/home/juanf/Documentos/PruebaTecnica/PruebaT/PruebaTW.Client/PruebaTW.Client.csproj",
+  "expectedPackageFiles": [
+    "/home/juanf/.nuget/packages/system.io.pipelines/10.0.3/system.io.pipelines.10.0.3.nupkg.sha512",
+    "/home/juanf/.nuget/packages/system.net.http.json/10.0.3/system.net.http.json.10.0.3.nupkg.sha512",
+    "/home/juanf/.nuget/packages/system.text.encodings.web/10.0.3/system.text.encodings.web.10.0.3.nupkg.sha512",
+    "/home/juanf/.nuget/packages/system.text.json/10.0.3/system.text.json.10.0.3.nupkg.sha512",
+    "/home/juanf/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.23/microsoft.aspnetcore.app.ref.8.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}
